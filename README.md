@@ -1,4 +1,4 @@
-# dbzvrvs_rip — asset ripper for Dragon Ball Z: V.R.V.S. (Sega System 32, 1994)
+# dbzvrvs_rip — asset ripper for Dragon Ball Z: V.R.V.S. (ドラゴンボールZ V.R.V.S., Sega System 32, 1994)
 
 Takes the MAME `dbzvrvs.zip` ROM set and extracts sprites, backgrounds, music, sound effects and voices.
 The audio folders follow the tables of the game's sound driver (`tableN-<content>`), so every file says where it
